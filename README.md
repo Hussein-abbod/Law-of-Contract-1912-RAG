@@ -1,6 +1,6 @@
 # My Legal RAG Project - Law of Contract (1912)
 
-Hi there! 👋 This is my student project where I built a Retrieval-Augmented Generation (RAG) system to "chat" with the classic "Law of Contract (1912)" book. 
+In this project I built a Retrieval-Augmented Generation (RAG) system to "chat" with the classic "Law of Contract (1912)" book. 
 
 ## 🧠 How It Works
 
